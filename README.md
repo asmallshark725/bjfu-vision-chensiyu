@@ -18,6 +18,8 @@
 - `week7/`：卡尔曼滤波逐步学习源码，见 [week7/README.md](week7/README.md)。
 - `task5/`：含噪鼠标跟踪、未来预测、三色轨迹及 Q/R 对照实验，见 [task5/README.md](task5/README.md)。
 
+- `task6/`：综合任务，串联装甲板检测、PnP 测距与卡尔曼预测，见 [task6/README.md](task6/README.md)。
+
 ## 已练习内容
 
 - 变量、输入输出与算术运算
@@ -51,5 +53,5 @@ g++ -std=c++17 -o week2/day8 week2/day8.cpp
 ./week2/day8
 ```
 
-早期单文件练习可独立编译；task2、task3、week5、week6、week7、task4 和 task5 按各自 README 使用 CMake 构建。构建目录由根目录 .gitignore 忽略。
+早期单文件练习可独立编译；task2、task3、week5、week6、week7、task4、task5 和 task6 按各自 README 使用 CMake 构建。构建目录由根目录 .gitignore 忽略。
 第一周结业自测：已完成。

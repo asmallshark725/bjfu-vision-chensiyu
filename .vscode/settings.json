@@ -1,13 +1,14 @@
 {
-  "cmake.sourceDirectory": "${workspaceFolder}/task5",
+  "cmake.sourceDirectory": "${workspaceFolder}/task6",
   "C_Cpp.default.compileCommands": [
     "${workspaceFolder}/task5/build/compile_commands.json",
     "${workspaceFolder}/week7/build/compile_commands.json",
     "${workspaceFolder}/week5/build/compile_commands.json",
     "${workspaceFolder}/week6/build/compile_commands.json",
-    "${workspaceFolder}/task4/build/compile_commands.json"
+    "${workspaceFolder}/task4/build/compile_commands.json",
+    "${workspaceFolder}/task6/build/compile_commands.json"
   ],
   "editor.inlineSuggest.enabled": false,
   "github.copilot.nextEditSuggestions.enabled": false,
-  "cmake.buildDirectory": "${workspaceFolder}/task5/build"
+  "cmake.buildDirectory": "${workspaceFolder}/task6/build"
 }
